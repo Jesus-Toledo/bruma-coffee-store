@@ -1,0 +1,19 @@
+/*basic reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Variables*/
+:root {
+    --cream: #f5f0e8;
+    --dark: #1a1612;
+    --brown: #6b4c35;
+    --brown-light: #a67c5b;
+    --mist: #e8e0d4;
+    --text-muted: #8a7a6e;
+
+    --font-display: "Cormorant Garamond";
+    --font-body: "DM Sans";
+}
